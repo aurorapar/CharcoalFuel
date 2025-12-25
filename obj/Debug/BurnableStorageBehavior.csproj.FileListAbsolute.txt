@@ -1,0 +1,13 @@
+/home/aurora/RiderProjects/BurnableStorage/BurnableStorageBehavior/bin/Debug/Mods/mod/modinfo.json
+/home/aurora/RiderProjects/BurnableStorage/BurnableStorageBehavior/bin/Debug/Mods/mod/BurnableStorageBehavior.deps.json
+/home/aurora/RiderProjects/BurnableStorage/BurnableStorageBehavior/bin/Debug/Mods/mod/BurnableStorageBehavior.dll
+/home/aurora/RiderProjects/BurnableStorage/BurnableStorageBehavior/bin/Debug/Mods/mod/BurnableStorageBehavior.pdb
+/home/aurora/RiderProjects/BurnableStorage/BurnableStorageBehavior/obj/Debug/BurnableStorageBehavior.csproj.AssemblyReference.cache
+/home/aurora/RiderProjects/BurnableStorage/BurnableStorageBehavior/obj/Debug/BurnableStorageBehavior.GeneratedMSBuildEditorConfig.editorconfig
+/home/aurora/RiderProjects/BurnableStorage/BurnableStorageBehavior/obj/Debug/BurnableStorageBehavior.AssemblyInfoInputs.cache
+/home/aurora/RiderProjects/BurnableStorage/BurnableStorageBehavior/obj/Debug/BurnableStorageBehavior.AssemblyInfo.cs
+/home/aurora/RiderProjects/BurnableStorage/BurnableStorageBehavior/obj/Debug/BurnableStorageBehavior.csproj.CoreCompileInputs.cache
+/home/aurora/RiderProjects/BurnableStorage/BurnableStorageBehavior/obj/Debug/BurnableStorageBehavior.dll
+/home/aurora/RiderProjects/BurnableStorage/BurnableStorageBehavior/obj/Debug/refint/BurnableStorageBehavior.dll
+/home/aurora/RiderProjects/BurnableStorage/BurnableStorageBehavior/obj/Debug/BurnableStorageBehavior.pdb
+/home/aurora/RiderProjects/BurnableStorage/BurnableStorageBehavior/obj/Debug/ref/BurnableStorageBehavior.dll

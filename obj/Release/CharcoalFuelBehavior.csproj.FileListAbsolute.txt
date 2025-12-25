@@ -1,0 +1,14 @@
+/home/aurora/RiderProjects/BurnableStorage/CharcoalFuelBehavior/bin/Release/Mods/mod/modinfo.json
+/home/aurora/RiderProjects/BurnableStorage/CharcoalFuelBehavior/bin/Release/Mods/mod/CharcoalFuelBehavior.deps.json
+/home/aurora/RiderProjects/BurnableStorage/CharcoalFuelBehavior/bin/Release/Mods/mod/CharcoalFuelBehavior.dll
+/home/aurora/RiderProjects/BurnableStorage/CharcoalFuelBehavior/bin/Release/Mods/mod/CharcoalFuelBehavior.pdb
+/home/aurora/RiderProjects/BurnableStorage/CharcoalFuelBehavior/obj/Release/CharcoalFuelBehavior.csproj.AssemblyReference.cache
+/home/aurora/RiderProjects/BurnableStorage/CharcoalFuelBehavior/obj/Release/CharcoalFuelBehavior.GeneratedMSBuildEditorConfig.editorconfig
+/home/aurora/RiderProjects/BurnableStorage/CharcoalFuelBehavior/obj/Release/CharcoalFuelBehavior.AssemblyInfoInputs.cache
+/home/aurora/RiderProjects/BurnableStorage/CharcoalFuelBehavior/obj/Release/CharcoalFuelBehavior.AssemblyInfo.cs
+/home/aurora/RiderProjects/BurnableStorage/CharcoalFuelBehavior/obj/Release/CharcoalFuelBehavior.csproj.CoreCompileInputs.cache
+/home/aurora/RiderProjects/BurnableStorage/CharcoalFuelBehavior/obj/Release/CharcoalFuelBehavior.dll
+/home/aurora/RiderProjects/BurnableStorage/CharcoalFuelBehavior/obj/Release/refint/CharcoalFuelBehavior.dll
+/home/aurora/RiderProjects/BurnableStorage/CharcoalFuelBehavior/obj/Release/CharcoalFuelBehavior.pdb
+/home/aurora/RiderProjects/BurnableStorage/CharcoalFuelBehavior/obj/Release/ref/CharcoalFuelBehavior.dll
+/home/aurora/RiderProjects/BurnableStorage/CharcoalFuelBehavior/bin/Release/Mods/mod/assets/charcoalfuel/patches/charcoalfuel-stick.json

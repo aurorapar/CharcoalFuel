@@ -1,0 +1,14 @@
+{
+    "type": "Code",
+    "modid": "charcoalfuel",
+    "name": "Charcoal Fuel",
+    "authors": [
+        "Aurorlock"
+    ],
+    "contributors": ["SpearAndFang", "The Insanity God"],
+    "description": "Allows firepits to be placed on objects without being an ItemFirewood to be able to create charcoal",
+    "version": "1.0.0",
+    "dependencies": {
+        "game": "1.21.0"
+    }
+}
